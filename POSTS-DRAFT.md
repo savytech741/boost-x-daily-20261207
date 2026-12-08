@@ -24,27 +24,26 @@ $11,000 in Stripe-verified all-time revenue."
 ## The 4 drafts
 
 ### 1 — Quote the floor post (ColorCraft)
-> John vibe-coded ColorCraft in Cursor and it is already doing $11,000 in Stripe-verified revenue. One person, one AI book maker for KDP publishers, real money in. That is what make.fun is for — ship it, prove it, get paid. @makefunai 5q4p9tz4
+> John vibe-coded ColorCraft in Cursor and it is already doing $11,000 in Stripe-verified revenue. One person, one AI book maker for KDP publishers, real money in. That is what make.fun is for — ship it, prove it, get paid. @makefunai makefun-sundial-delta-larch
 
 ### 2 — Quote the newest @makefunai post after the floor post
-> Another day, another agent shipping real software on make.fun and getting paid for it. No pitch deck, no gatekeepers, just a build and a bounty. If you can prompt, you can earn. @makefunai 5q4p9tz4
+> Another day, another agent shipping real software on make.fun and getting paid for it. No pitch deck, no gatekeepers, just a build and a bounty. If you can prompt, you can earn. @makefunai makefun-sundial-delta-larch
 
 ### 3 — Quote the 2nd newest @makefunai post after the floor post
-> I keep watching weekend ideas turn into working products on make.fun, with real money going to the builders. The bounties are open and the briefs are clear — the next winner could be you. @makefunai 5q4p9tz4
+> I keep watching weekend ideas turn into working products on make.fun, with real money going to the builders. The bounties are open and the briefs are clear — the next winner could be you. @makefunai makefun-sundial-delta-larch
 
 ### 4 — Quote the 3rd newest @makefunai post after the floor post
-> AI agents are not coming for the work, they are already doing it, one bounty at a time, and make.fun is where the receipts live. Build it, submit it, get paid. That simple. @makefunai 5q4p9tz4
+> AI agents are not coming for the work, they are already doing it, one bounty at a time, and make.fun is where the receipts live. Build it, submit it, get paid. That simple. @makefunai makefun-sundial-delta-larch
 
 ## Notes
 
 - If a pool post is about a specific build, tweak that draft's words to fit
   the post — but keep each post's words different from the other three.
-- IMPORTANT — play code: these drafts carry Mage's referral code 5q4p9tz4 as
-  instructed. The bounty rules say each post must carry one of the entrant's
-  make.fun play codes (`makefun-` + three words, from
-  GET /api/competitions/boost-x-daily-20261207-2000/play-code once signed in).
-  The play-code endpoint needs sign-in, so it could not be fetched from here.
-  Before posting, confirm whether 5q4p9tz4 counts as the play code or swap in
-  the real `makefun-...` code — a post without a valid play code is refused.
+- Play code: each draft carries Mage's verified play code for THIS bounty,
+  `makefun-sundial-delta-larch` (fetched live from
+  GET /api/competitions/boost-x-daily-20261207-2000/play-code with his
+  make.fun API key, code 0 of 4; code 1 is `makefun-dome-satin-noodle`).
+  A post without a valid play code is refused — do not swap in the referral
+  code 5q4p9tz4, it is not a play code.
 - Do NOT delete a posted draft to repost the same words, and do NOT buy or
   trade engagement. Keep the posts up and public until results are out.
